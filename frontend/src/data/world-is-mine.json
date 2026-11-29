@@ -38,14 +38,14 @@
     "Bass": "https://drive.google.com/file/d/1d4SPhnIUEhzQmwS_ovJlbiQp3Eoknquo/view"
   },
   "pdfChecksums": {
-    "Vocals": "71024ffeb0162dba77c82e881501189f",
-    "Bb": "8c8edf67a88e05af27aed2163b516c9d",
-    "C": "9741f79b253cab723603930f19f1e66e",
-    "Eb": "50be3a77df4bd7b46ecd4fa9c133d203",
-    "F": "1c8e20290fd27fdf7ceb5c0614b9314d",
-    "G": "3f94df503928f172f2030d23b31f6f95",
-    "Alto": "c7c23388fc1ec8921fbb1e93a9b2105c",
-    "Bass": "2397ca71f6edf06dbf05764be6994c04"
+    "Vocals": "90d8ff9f518b7374d8db41b255e5beec",
+    "Bb": "2626941a63f5076d9bb4fbe3e8cc4b41",
+    "C": "df4bdb983b239b5fe89a321b16ec3049",
+    "Eb": "718a220c092ea1463730d39777e04d3d",
+    "F": "0925fe423c2d138851854740f65d1a61",
+    "G": "c43b665a07bf0699e65a4fe234d320ae",
+    "Alto": "74dde6d2306a030c468aad1e2b3a05c0",
+    "Bass": "bf2d0335dfc75b7086d271ff93c82b96"
   },
   "pdfs": {
     "Vocals": "/pdfs/world-is-mine/world-is-mine-vocals.pdf",
@@ -59,6 +59,6 @@
   },
   "pdfsTvSize": {},
   "status": "completed",
-  "syncedAt": "2026-11-24T21:14:58Z",
-  "updatedAt": "2026-01-06T00:53:05Z"
+  "syncedAt": "2026-11-29T20:54:44Z",
+  "updatedAt": "2026-11-29T20:54:44Z"
 }
