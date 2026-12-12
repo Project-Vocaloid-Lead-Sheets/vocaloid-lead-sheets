@@ -165,3 +165,28 @@ const producers = computed(() => songsStore.allProducers);
 const singers = computed(() => songsStore.allSingers);
 const labels = computed(() => songsStore.allLabels);
 ```
+
+# Other tools
+
+## Checking Video Links
+
+Check the availability of video links. YouTube
+checks use `yt-dlp` to detect removed videos; other platforms use regular HTTP checks.
+
+```bash
+# Check all entries in videoLinks JSON files
+python scripts/check_video_links.py --type all
+
+# Check YouTube links only
+python scripts/check_video_links.py --type youtube
+
+# Read all rows, including in-progress entries, from the sheet
+# This is slower and consumes sheets API quota, so only use it if necessary
+python scripts/check_video_links.py --type youtube --from-sheet
+```
+
+`--from-sheet` uses the same
+service-account credentials and `GOOGLE_SHEET_ID` as the sheet sync scripts.
+
+The checker uses up to 4 simultaneous checks and a 10-second per-request
+timeout by default. Adjust these with `--workers` and `--timeout`.
