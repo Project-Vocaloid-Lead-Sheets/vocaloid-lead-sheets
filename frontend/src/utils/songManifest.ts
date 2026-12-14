@@ -30,6 +30,7 @@ export const SONG_MANIFEST = [
   'liar-dancer.json',
   'long-tone-test.json',
   'love-is-war.json',
+  'love-trial.json',
   'luka-lukanight-fever.json',
   'magnet.json',
   'matryoshka.json',

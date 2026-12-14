@@ -1,0 +1,34 @@
+{
+  "title": "Love Trial",
+  "alternativeNames": [],
+  "producer": "40mP",
+  "additionalProducers": [],
+  "singer": "Hatsune Miku",
+  "additionalVoices": [],
+  "releaseDate": "20140610",
+  "length": "3:42",
+  "tvSizeLength": "",
+  "bpm": 135,
+  "key": [
+    "C# minor"
+  ],
+  "difficulties": {},
+  "labels": [],
+  "transcriber": "Whullum",
+  "videoLinks": {
+    "YouTube": "https://www.youtube.com/watch?v=TXzfQ0cP1P0"
+  },
+  "links": {
+    "C": "https://drive.google.com/file/d/1LcQLW7D1N08yr6BzCp4GlYtWhJgoWFK3/view"
+  },
+  "pdfChecksums": {
+    "C": "48bfcbc70a20e9fbd63cfff5e0da11c4"
+  },
+  "pdfs": {
+    "C": "/pdfs/love-trial/love-trial-c.pdf"
+  },
+  "pdfsTvSize": {},
+  "status": "under review",
+  "syncedAt": "2026-12-14T18:49:23Z",
+  "updatedAt": "2026-12-14T18:49:23Z"
+}
