@@ -12,8 +12,8 @@
   "tvSizeLength": "",
   "bpm": 185,
   "key": [
-    "Db major",
-    "D major"
+    "Bb minor",
+    "B minor"
   ],
   "difficulties": {
     "melodic": 4,
@@ -63,6 +63,6 @@
   },
   "pdfsTvSize": {},
   "status": "completed",
-  "syncedAt": "2026-11-24T21:14:58Z",
+  "syncedAt": "2026-12-18T01:14:55Z",
   "updatedAt": "2026-10-15T03:43:49Z"
 }
