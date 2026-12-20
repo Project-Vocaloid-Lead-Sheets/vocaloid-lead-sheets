@@ -31,14 +31,14 @@
     "Bass": "https://drive.google.com/file/d/1rCYa5bUW-33i7g-FlOYOyU53zoqU7HTm/view"
   },
   "pdfChecksums": {
-    "Vocals": "d2d80903c8be038ab10f235c7601d175",
-    "Bb": "cf9c5d37ce1ebda776d027f94c214896",
-    "C": "30507b3643cb989e2e70ee33ffd6e14e",
-    "Eb": "927e8d2c0c5a694a96975b0f6af7b5ee",
-    "F": "f11b4692414d9c4501a887df04ed724c",
-    "G": "9d624767b6160335b215918f1d7b40a4",
-    "Alto": "5395d9c1a58c0d2504178ad683ef0659",
-    "Bass": "7c44599d9a6f35c217b302c4d703681d"
+    "Vocals": "b96e0a04a6bcc9f2b06fa3eb7978c4ec",
+    "Bb": "741b59c96eae27e75fa586301001768f",
+    "C": "a18f51ac494e0bfa0919bace647dc64c",
+    "Eb": "b5563942de033876c22048d0bcbe7c66",
+    "F": "e57484a4cd8a3fc313a0b639113de0ac",
+    "G": "ef6fdec3947da47dc335cc902b2da90a",
+    "Alto": "fa6270115de7af3a7602baf4cef7fef0",
+    "Bass": "b0876980c28d558566b03984c0c21bee"
   },
   "pdfs": {
     "Vocals": "/pdfs/cantarella/cantarella-vocals.pdf",
@@ -52,6 +52,6 @@
   },
   "pdfsTvSize": {},
   "status": "under review",
-  "syncedAt": "2026-12-05T01:26:23Z",
-  "updatedAt": "2026-12-05T01:26:23Z"
+  "syncedAt": "2026-12-20T19:56:48Z",
+  "updatedAt": "2026-12-20T19:56:48Z"
 }
