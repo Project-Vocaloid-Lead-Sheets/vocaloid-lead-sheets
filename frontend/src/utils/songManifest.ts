@@ -13,6 +13,7 @@ export const SONG_MANIFEST = [
   'dont-go.json',
   'donut-hole.json',
   'emerald.json',
+  'getting-higher-and-higher.json',
   'ghost-rule.json',
   'glow.json',
   'god-ish.json',

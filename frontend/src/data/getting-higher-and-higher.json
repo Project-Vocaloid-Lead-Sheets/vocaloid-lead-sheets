@@ -1,0 +1,47 @@
+{
+  "title": "Getting Higher and Higher",
+  "alternativeNames": [
+    "Dandan Takaku Naru"
+  ],
+  "producer": "40mP",
+  "additionalProducers": [],
+  "singer": "Hatsune Miku",
+  "additionalVoices": [],
+  "releaseDate": "20150401",
+  "length": "2:25",
+  "tvSizeLength": "",
+  "bpm": 196,
+  "key": [
+    "B minor",
+    "C minor",
+    "C# minor",
+    "D minor",
+    "Eb minor",
+    "E minor",
+    "F minor",
+    "F# minor",
+    "G minor",
+    "G# minor",
+    "A minor",
+    "Bb minor"
+  ],
+  "difficulties": {},
+  "labels": [],
+  "transcriber": "Latios212",
+  "videoLinks": {
+    "YouTube": "https://www.youtube.com/watch?v=2qla5phsDEQ"
+  },
+  "links": {
+    "C": "https://drive.google.com/file/d/1uuzuC0DDt3RYXEEB2wYq5YIc9zzy5IQE/view"
+  },
+  "pdfChecksums": {
+    "C": "d085703687fbcd18e27abdc123d48d99"
+  },
+  "pdfs": {
+    "C": "/pdfs/getting-higher-and-higher/getting-higher-and-higher-c.pdf"
+  },
+  "pdfsTvSize": {},
+  "status": "under review",
+  "syncedAt": "2026-12-20T22:14:23Z",
+  "updatedAt": "2026-12-20T22:14:23Z"
+}
