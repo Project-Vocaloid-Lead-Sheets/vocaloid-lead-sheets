@@ -1,0 +1,39 @@
+{
+  "title": "NEWLY HUMAN FEELING",
+  "alternativeNames": [],
+  "producer": "Moe Shop",
+  "additionalProducers": [
+    "Jamie Paige"
+  ],
+  "singer": "GUMI",
+  "additionalVoices": [],
+  "releaseDate": "20250808",
+  "length": "3:13",
+  "tvSizeLength": "",
+  "bpm": 95,
+  "key": [
+    "Eb minor"
+  ],
+  "difficulties": {},
+  "labels": [],
+  "transcriber": "boracci channel",
+  "videoLinks": {
+    "YouTube": "https://www.youtube.com/watch?v=4YymJMmY4tQ"
+  },
+  "links": {
+    "Vocals": "https://drive.google.com/file/d/1bKJitRS0csMjZZx4fmdO_qgDhLb_pGok/view",
+    "C": "https://drive.google.com/file/d/1V4JjmtP4Gx0NYn7lcYlgzuzmFQTLcfCY/view"
+  },
+  "pdfChecksums": {
+    "Vocals": "20a7e43ca197a70b915b94d690ac6c4e",
+    "C": "7df2993bcc3f72d2ab298017f595e480"
+  },
+  "pdfs": {
+    "Vocals": "/pdfs/newly-human-feeling/newly-human-feeling-vocals.pdf",
+    "C": "/pdfs/newly-human-feeling/newly-human-feeling-c.pdf"
+  },
+  "pdfsTvSize": {},
+  "status": "under review",
+  "syncedAt": "2026-12-23T04:05:51Z",
+  "updatedAt": "2026-12-23T04:05:51Z"
+}

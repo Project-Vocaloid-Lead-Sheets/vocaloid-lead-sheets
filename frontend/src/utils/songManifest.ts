@@ -42,6 +42,7 @@ export const SONG_MANIFEST = [
   'miku.json',
   'monitoring.json',
   'mugen-no-ticket.json',
+  'newly-human-feeling.json',
   'night-sky-patrol-of-tomorrow.json',
   'otsukimi-recital.json',
   'oyasumination.json',
