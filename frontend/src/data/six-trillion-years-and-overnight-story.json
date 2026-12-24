@@ -41,14 +41,14 @@
     "Bass": "https://drive.google.com/file/d/1OTLh-v9HwAcjnWxzssZ08kyZ9n-XFp8z/view"
   },
   "pdfChecksums": {
-    "Vocals": "353910b63ee1f81b2c7ecf73527927df",
-    "Bb": "59e19f18d0ddcee9c63000cbc1bc6d82",
-    "C": "97feee01b760db553bff85caa6b74724",
-    "Eb": "6a2559449ba13bf060660e1cccd3f7b3",
-    "F": "133dbb3b5a99ed7d2024a28c2c680126",
-    "G": "f1667cbe1afe4f79ee6d4fb79664d59c",
-    "Alto": "b0725608981f647a4ba5bf82606b98c0",
-    "Bass": "0b56a5e44326880aee34d36ff82429a3"
+    "Vocals": "ac88cc2d189978f5e46e967e6d7225eb",
+    "Bb": "033945e2ab1ab4fc69e2077f3f249c5b",
+    "C": "807ec37b3f81a516d4bf59386c9582ee",
+    "Eb": "16926db7a174f5f115477b8c88e7cfab",
+    "F": "a82112c19fb0ad2a67282843297b012f",
+    "G": "3958d017380b086d22bb147445168915",
+    "Alto": "2a76f33b426a7c85c6465179e35ef0bc",
+    "Bass": "99c7022e6a14eb36190920583d1fff99"
   },
   "pdfs": {
     "Vocals": "/pdfs/six-trillion-years-and-overnight-story/six-trillion-years-and-overnight-story-vocals.pdf",
@@ -62,6 +62,6 @@
   },
   "pdfsTvSize": {},
   "status": "completed",
-  "syncedAt": "2026-12-24T20:33:28Z",
-  "updatedAt": "2026-12-24T20:33:28Z"
+  "syncedAt": "2026-12-24T20:53:06Z",
+  "updatedAt": "2026-12-24T20:53:06Z"
 }
