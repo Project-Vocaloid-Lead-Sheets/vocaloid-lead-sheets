@@ -22,18 +22,36 @@
   },
   "links": {
     "Vocals": "https://drive.google.com/file/d/1UR23bg7yDcAaZgjG9KrK9PgMu6Nuqy0p/view",
-    "C": "https://drive.google.com/file/d/12ZUI7awYCQBOcQVvIE6gNskbPawxanWc/view"
+    "Bb": "https://drive.google.com/file/d/1g9Cl6cIrOh88Pcl9fCmAvCsY7Lz-vN2O/view",
+    "C": "https://drive.google.com/file/d/12ZUI7awYCQBOcQVvIE6gNskbPawxanWc/view",
+    "Eb": "https://drive.google.com/file/d/1QxirZbQMsi19XWlXxaWENAwdDYkSp2zJ/view",
+    "F": "https://drive.google.com/file/d/1S0yGfy0MbumplNOBDP3b7kNfX-SWsc5T/view",
+    "G": "https://drive.google.com/file/d/1jhS1Pftr84qoSfbUL4-xkyBYhXYNSrC7/view",
+    "Alto": "https://drive.google.com/file/d/1FHqU3HHk_zyJujKN-5Kyc9u9mUzrhz3M/view",
+    "Bass": "https://drive.google.com/file/d/1PFh1foxugoZGkzJzCHst4ctwN6gaA1R-/view"
   },
   "pdfChecksums": {
-    "Vocals": "85282d3fb2f887a2f7ae6451ec6853f4",
-    "C": "502f1c3157fe0492e6ab51818f954b21"
+    "Vocals": "c930197e18067ca9545ea1cb7f3e10c0",
+    "Bb": "58200861d5dcebd2fcfacc439a768fed",
+    "C": "1a29a7bff11cfd72c362a654ea339f5e",
+    "Eb": "dfc78f71d8f3525ea1542ba5ecb94427",
+    "F": "1cc7473feccfdae1b1d921b5d2f9bf65",
+    "G": "7d9f61c2d361fa9809e91403629cb9e2",
+    "Alto": "0ac4b077f9e38165e647171bb9e1a143",
+    "Bass": "ca949b1ffc79c1cc38ef2d024e8baa5b"
   },
   "pdfs": {
     "Vocals": "/pdfs/love-is-war/love-is-war-vocals.pdf",
-    "C": "/pdfs/love-is-war/love-is-war-c.pdf"
+    "Bb": "/pdfs/love-is-war/love-is-war-bb.pdf",
+    "C": "/pdfs/love-is-war/love-is-war-c.pdf",
+    "Eb": "/pdfs/love-is-war/love-is-war-eb.pdf",
+    "F": "/pdfs/love-is-war/love-is-war-f.pdf",
+    "G": "/pdfs/love-is-war/love-is-war-g.pdf",
+    "Alto": "/pdfs/love-is-war/love-is-war-alto.pdf",
+    "Bass": "/pdfs/love-is-war/love-is-war-bass.pdf"
   },
   "pdfsTvSize": {},
   "status": "under review",
-  "syncedAt": "2026-12-23T00:02:29Z",
-  "updatedAt": "2026-12-23T00:02:29Z"
+  "syncedAt": "2026-12-24T19:28:08Z",
+  "updatedAt": "2026-12-24T19:28:08Z"
 }
