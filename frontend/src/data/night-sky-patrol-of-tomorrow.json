@@ -41,7 +41,7 @@
   "pdfChecksums": {
     "Vocals": "6cc68e712e8c3fbb4efc81592134ce21",
     "Bb": "7b8794b8418afc119f86626108103183",
-    "C": "34cdc3e11dd7ef39853055de23a1faf1",
+    "C": "ae8ca327571271f8a576da80ab4c5c9a",
     "Eb": "7f1e9256c74caf78fc600cd6f0040927",
     "F": "d5800d2f593af5369d627566bc6a7c21",
     "G": "b843f50d0c08470436023f374e5bc346",
@@ -60,6 +60,6 @@
   },
   "pdfsTvSize": {},
   "status": "completed",
-  "syncedAt": "2026-11-24T21:14:58Z",
-  "updatedAt": "2025-12-11T01:52:54Z"
+  "syncedAt": "2026-12-24T20:17:34Z",
+  "updatedAt": "2026-12-24T20:17:34Z"
 }
