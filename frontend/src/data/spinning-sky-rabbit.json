@@ -1,0 +1,35 @@
+{
+  "title": "Spinning Sky Rabbit",
+  "alternativeNames": [],
+  "producer": "Orangestar",
+  "additionalProducers": [],
+  "singer": "Hatsune Miku",
+  "additionalVoices": [],
+  "releaseDate": "20161115",
+  "length": "2:55",
+  "tvSizeLength": "",
+  "bpm": 120,
+  "key": [
+    "Db major",
+    "Bb minor"
+  ],
+  "difficulties": {},
+  "labels": [],
+  "transcriber": "Quintec",
+  "videoLinks": {
+    "YouTube": "https://www.youtube.com/watch?v=CLywtSOj4NA"
+  },
+  "links": {
+    "C": "https://drive.google.com/file/d/1iApnLcegoxhDhLTAEKjiMQIDf582mKTc/view"
+  },
+  "pdfChecksums": {
+    "C": "27929980fc6b187afe1b1849feb325ef"
+  },
+  "pdfs": {
+    "C": "/pdfs/spinning-sky-rabbit/spinning-sky-rabbit-c.pdf"
+  },
+  "pdfsTvSize": {},
+  "status": "under review",
+  "syncedAt": "2026-12-25T08:13:06Z",
+  "updatedAt": "2026-12-25T08:13:06Z"
+}

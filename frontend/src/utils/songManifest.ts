@@ -55,6 +55,7 @@ export const SONG_MANIFEST = [
   'senbonzakura.json',
   'six-trillion-years-and-overnight-story.json',
   'song-of-the-eared-robot.json',
+  'spinning-sky-rabbit.json',
   'square-up.json',
   'stardust-utopia.json',
   'tale-of-the-deep-sea-lily.json',
