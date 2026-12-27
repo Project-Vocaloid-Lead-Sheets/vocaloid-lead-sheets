@@ -21,16 +21,19 @@
     "YouTube": "https://www.youtube.com/watch?v=L0tcMxp8Iy8"
   },
   "links": {
+    "Vocals": "https://drive.google.com/file/d/1iDx484sqdY40dvPFh_XyvDxdyzbTe-YQ/view",
     "C": "https://drive.google.com/file/d/1oueq6wFThxnn66g8WYrGweGArYNvvp-U/view"
   },
   "pdfChecksums": {
-    "C": "05184f8eaf8eb86463d8da61db3e27a2"
+    "Vocals": "c5c3499bd5d4e836e7dd98f7e48441da",
+    "C": "9e849976038b0db1c2fedd6fbde6549d"
   },
   "pdfs": {
+    "Vocals": "/pdfs/dont-go/dont-go-vocals.pdf",
     "C": "/pdfs/dont-go/dont-go-c.pdf"
   },
   "pdfsTvSize": {},
   "status": "under review",
-  "syncedAt": "2026-11-24T21:14:58Z",
-  "updatedAt": "2026-11-07T20:08:02Z"
+  "syncedAt": "2026-12-27T20:38:38Z",
+  "updatedAt": "2026-12-27T20:38:38Z"
 }
