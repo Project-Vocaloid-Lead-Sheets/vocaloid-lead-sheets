@@ -25,8 +25,8 @@
     "C": "https://drive.google.com/file/d/1oueq6wFThxnn66g8WYrGweGArYNvvp-U/view"
   },
   "pdfChecksums": {
-    "Vocals": "c5c3499bd5d4e836e7dd98f7e48441da",
-    "C": "9e849976038b0db1c2fedd6fbde6549d"
+    "Vocals": "1e51ec1a40fc96edd2d9a386c30b7157",
+    "C": "8c1636f2e5183d6aec952efa20c36aae"
   },
   "pdfs": {
     "Vocals": "/pdfs/dont-go/dont-go-vocals.pdf",
@@ -34,6 +34,6 @@
   },
   "pdfsTvSize": {},
   "status": "under review",
-  "syncedAt": "2026-12-27T20:38:38Z",
-  "updatedAt": "2026-12-27T20:38:38Z"
+  "syncedAt": "2026-12-27T20:40:47Z",
+  "updatedAt": "2026-12-27T20:40:47Z"
 }
