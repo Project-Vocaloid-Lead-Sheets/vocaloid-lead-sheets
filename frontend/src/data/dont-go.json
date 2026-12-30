@@ -31,14 +31,14 @@
     "Bass": "https://drive.google.com/file/d/1RixYSFG7a26BENWeKB3dSPA_P8zfO9M7/view"
   },
   "pdfChecksums": {
-    "Vocals": "e72dd0ccff0382ec31f9878560e162a7",
-    "Bb": "4bed20f5a0141bdd033007c8d889273a",
-    "C": "45e52353e4907d78c32cb5e4c5b63677",
-    "Eb": "bd9744c16643d41cf00bb56dfaec0157",
-    "F": "8be4c803902002a4ad419c8da3021ae5",
-    "G": "129b79dc63b4ae1aebc7eb1271791324",
-    "Alto": "e0f2b3ac44c0893d20f07547de3677e3",
-    "Bass": "098b59965d6c956e192701e0a01db9b5"
+    "Vocals": "76b1da98ef65d0d6fbdd4b69065c8bbd",
+    "Bb": "7891824955bd673af308dd8e8a90b3c9",
+    "C": "78ef38f7ba8600fe9796ed8ca8794ba3",
+    "Eb": "510283d2c1a3c6c20f09eb19e705d9b0",
+    "F": "ca108b8434a182da86ae1fbf2514b79d",
+    "G": "b8414f91794e7baefa8c2522aee38443",
+    "Alto": "1ab3d8e746526c9147aef6208784ad88",
+    "Bass": "dd6a56600df7f23ed2374637a9f86e77"
   },
   "pdfs": {
     "Vocals": "/pdfs/dont-go/dont-go-vocals.pdf",
@@ -52,6 +52,6 @@
   },
   "pdfsTvSize": {},
   "status": "under review",
-  "syncedAt": "2026-12-29T18:14:39Z",
-  "updatedAt": "2026-12-29T18:14:39Z"
+  "syncedAt": "2026-12-30T22:13:11Z",
+  "updatedAt": "2026-12-30T22:13:11Z"
 }
