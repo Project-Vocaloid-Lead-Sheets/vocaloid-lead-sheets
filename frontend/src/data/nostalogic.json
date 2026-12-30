@@ -1,0 +1,34 @@
+{
+  "title": "Nostalogic",
+  "alternativeNames": [],
+  "producer": "yuukiss",
+  "additionalProducers": [],
+  "singer": "MEIKO",
+  "additionalVoices": [],
+  "releaseDate": "20100228",
+  "length": "4:01",
+  "tvSizeLength": "",
+  "bpm": 140,
+  "key": [
+    "E minor"
+  ],
+  "difficulties": {},
+  "labels": [],
+  "transcriber": "Nap1400",
+  "videoLinks": {
+    "YouTube": "https://www.youtube.com/watch?v=dU5scH-eWuE"
+  },
+  "links": {
+    "C": "https://drive.google.com/file/d/15APy8mAHfCKsQu8zuuUEuDyghQ96OrGP/view"
+  },
+  "pdfChecksums": {
+    "C": "30889109a52392da5b6155fcde1d4f47"
+  },
+  "pdfs": {
+    "C": "/pdfs/nostalogic/nostalogic-c.pdf"
+  },
+  "pdfsTvSize": {},
+  "status": "under review",
+  "syncedAt": "2026-12-30T05:22:54Z",
+  "updatedAt": "2026-12-30T05:22:54Z"
+}

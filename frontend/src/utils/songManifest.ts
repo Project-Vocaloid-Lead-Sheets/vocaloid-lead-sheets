@@ -44,6 +44,7 @@ export const SONG_MANIFEST = [
   'mugen-no-ticket.json',
   'newly-human-feeling.json',
   'night-sky-patrol-of-tomorrow.json',
+  'nostalogic.json',
   'otsukimi-recital.json',
   'oyasumination.json',
   'patchwork-staccato.json',
