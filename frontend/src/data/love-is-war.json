@@ -31,14 +31,14 @@
     "Bass": "https://drive.google.com/file/d/1PFh1foxugoZGkzJzCHst4ctwN6gaA1R-/view"
   },
   "pdfChecksums": {
-    "Vocals": "c930197e18067ca9545ea1cb7f3e10c0",
-    "Bb": "58200861d5dcebd2fcfacc439a768fed",
-    "C": "1a29a7bff11cfd72c362a654ea339f5e",
-    "Eb": "dfc78f71d8f3525ea1542ba5ecb94427",
-    "F": "1cc7473feccfdae1b1d921b5d2f9bf65",
-    "G": "7d9f61c2d361fa9809e91403629cb9e2",
-    "Alto": "0ac4b077f9e38165e647171bb9e1a143",
-    "Bass": "ca949b1ffc79c1cc38ef2d024e8baa5b"
+    "Vocals": "18f078fd1068dc685a8e9921774c867b",
+    "Bb": "d9ccf2634a581b75c21f6426543e0ae0",
+    "C": "d9ada9637daa74ed3db426cf81bf86a8",
+    "Eb": "51c568e6fb187d81f822c00bac4f25d6",
+    "F": "d44a58ed91d0922f7de3791049166285",
+    "G": "f287f1f972f4b0abb85555b835c662b5",
+    "Alto": "051ddd00ff88e575ed7fd6183a4b46e5",
+    "Bass": "bb77321a6f60386b3b3c8d047513c8c3"
   },
   "pdfs": {
     "Vocals": "/pdfs/love-is-war/love-is-war-vocals.pdf",
@@ -52,6 +52,6 @@
   },
   "pdfsTvSize": {},
   "status": "under review",
-  "syncedAt": "2026-12-24T19:28:08Z",
-  "updatedAt": "2026-12-24T19:28:08Z"
+  "syncedAt": "2026-12-30T04:42:51Z",
+  "updatedAt": "2026-12-30T04:42:51Z"
 }
